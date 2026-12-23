@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f7f5;
+    color: #24332d;
+}
+
+header {
+    background: #176b50;
+    color: white;
+    padding: 22px 5%;
+}
+
+header h1 {
+    margin: 0 0 16px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #0e513b;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h2 {
+    color: #176b50;
+}
+
+.welcome, .message {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    display: block;
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    color: #24332d;
+    text-decoration: none;
+    border: 1px solid #dce8e1;
+}
+
+.card:hover {
+    border-color: #176b50;
+    transform: translateY(-2px);
+}
+
+.card h3 {
+    color: #176b50;
+    margin-top: 0;
+}
+
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 550px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd8d0;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+button, .button-link {
+    display: inline-block;
+    background: #176b50;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+button:hover, .button-link:hover {
+    background: #0e513b;
+}
+
+button.secondary {
+    background: #64766c;
+    margin-right: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin: 15px 0 28px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #dce5df;
+    text-align: left;
+}
+
+th {
+    background: #e2eee7;
+}
+
+.sql-box {
+    margin-top: 35px;
+    background: #17251f;
+    color: #e7f2eb;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.sql-box h3 {
+    margin-top: 0;
+    color: #b9e2ca;
+}
+
+.sql-box pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.sale-row {
+    border-bottom: 1px solid #dce5df;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
