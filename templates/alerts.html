@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Stock Alerts{% endblock %}
+{% block content %}
+<h2>Stock Alerts</h2>
+
+<h3>Low Stock Medicines (fewer than 10)</h3>
+<table>
+    <tr><th>Medicine ID</th><th>Name</th><th>Stock</th></tr>
+    {% for m in low_stock %}
+    <tr><td>{{ m[0] }}</td><td>{{ m[1] }}</td><td>{{ m[2] }}</td></tr>
+    {% else %}
+    <tr><td colspan="3">No low-stock medicines.</td></tr>
+    {% endfor %}
+</table>
+
+<h3>Medicines Expiring Within 30 Days</h3>
+<table>
+    <tr><th>Medicine ID</th><th>Name</th><th>Expiry Date</th></tr>
+    {% for m in expiring %}
+    <tr><td>{{ m[0] }}</td><td>{{ m[1] }}</td><td>{{ m[2] }}</td></tr>
+    {% else %}
+    <tr><td colspan="3">No medicines expiring within 30 days.</td></tr>
+    {% endfor %}
+</table>
+{% endblock %}
