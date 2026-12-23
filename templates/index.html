@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="welcome">
+    <h2>Welcome to our Pharmacy</h2>
+    <p>Manage suppliers, medicines, sales and stock alerts in one place.</p>
+</section>
+
+<div class="cards">
+    <a class="card" href="{{ url_for('add_supplier') }}"><h3>Add Supplier</h3><p>Register a new medicine supplier.</p></a>
+    <a class="card" href="{{ url_for('add_medicine') }}"><h3>Add Medicine</h3><p>Add medicine details and stock.</p></a>
+    <a class="card" href="{{ url_for('medicines') }}"><h3>View Medicines</h3><p>Check medicine prices and stock.</p></a>
+    <a class="card" href="{{ url_for('new_sale') }}"><h3>New Sale</h3><p>Create a bill with multiple medicines.</p></a>
+    <a class="card" href="{{ url_for('alerts') }}"><h3>Stock Alerts</h3><p>Find low-stock and soon-to-expire medicines.</p></a>
+    <a class="card" href="{{ url_for('suppliers') }}"><h3>View Suppliers</h3><p>See registered suppliers.</p></a>
+</div>
+{% endblock %}
