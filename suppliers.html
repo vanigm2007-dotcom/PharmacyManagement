@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Suppliers{% endblock %}
+{% block content %}
+<h2>Supplier Details</h2>
+<table>
+    <tr><th>Supplier ID</th><th>Name</th><th>Phone</th></tr>
+    {% for s in suppliers %}
+    <tr><td>{{ s[0] }}</td><td>{{ s[1] }}</td><td>{{ s[2] or '-' }}</td></tr>
+    {% else %}
+    <tr><td colspan="3">No suppliers added yet.</td></tr>
+    {% endfor %}
+</table>
+{% endblock %}
